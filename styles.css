@@ -1,0 +1,67 @@
+.bridge-to-base-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  line-height: 1;
+  transition: all 0.15s ease;
+  text-decoration: none;
+  cursor: pointer;
+  
+  /* Base chain blue */
+  background-color: #0052FF;
+  color: #ffffff;
+  
+  /* Match pump.fun button sizing */
+  height: auto;
+  padding: 5px 10px;
+}
+
+.bridge-to-base-btn:hover {
+  background-color: #0047e0;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 82, 255, 0.4);
+}
+
+.bridge-to-base-btn:active {
+  transform: translateY(0);
+}
+
+.bridge-btn-icon {
+  flex-shrink: 0;
+}
+
+.bridge-btn-text {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+/* Responsive - hide text on smaller screens like other buttons */
+@media (max-width: 768px) {
+  .bridge-to-base-btn {
+    height: 36px;
+    width: 36px;
+    padding: 0;
+  }
+  
+  .bridge-btn-text {
+    display: none;
+  }
+  
+  .bridge-btn-icon {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 768px) {
+  .bridge-to-base-btn {
+    height: 40px;
+    width: 40px;
+  }
+}
+

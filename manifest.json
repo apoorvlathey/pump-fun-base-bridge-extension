@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Pump.fun Bridge to Base",
+  "description": "Adds a 'Bridge to Base' button on pump.fun coin pages",
+  "version": "1.0.0",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["https://pump.fun/coin/*", "https://www.pump.fun/coin/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
+
